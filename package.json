@@ -15,12 +15,11 @@
     "build": "turbo run build",
     "lint": "turbo run lint",
     "format": "prettier -w .",
-    "prepare": "husky install"
+    "prepare": "husky install || true"
   },
   "devDependencies": {
     "@iconify-json/carbon": "^1.2.18",
     "@iconify/tailwind": "^1.2.0",
-    "@tailwind-compiler/ssr": "^4.1.21",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
     "eslint": "^8.57.1",

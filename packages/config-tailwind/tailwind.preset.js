@@ -1,16 +1,12 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import { addDynamicIconSelectors } from '@iconify/tailwind';
-// import ssr from "@tailwind-compiler/ssr";
 
 const TAILWIND_PLUGINS = [
   require('@tailwindcss/aspect-ratio'),
   require('@tailwindcss/forms'),
   require('@tailwindcss/typography'),
-  require('@tailwind-compiler/ssr').config(),
 ];
 const CUSTOM_PLUGINS = [addDynamicIconSelectors()];
-
-// ssr.config();
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {

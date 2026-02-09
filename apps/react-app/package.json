@@ -8,6 +8,10 @@
     "format": "prettier -w ."
   },
   "dependencies": {
+    "@iconify-json/carbon": "^1.2.18",
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/typography": "^0.5.19",
     "ethers": "^6.8.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
