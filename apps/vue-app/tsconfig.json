@@ -1,0 +1,11 @@
+{
+  "extends": "../../packages/config-ts/tsconfig.base.json",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "types": ["vite/client"]
+  },
+  "include": ["src", "src/**/*.vue"]
+}

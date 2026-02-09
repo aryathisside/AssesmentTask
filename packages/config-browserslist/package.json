@@ -1,0 +1,8 @@
+{
+  "name": "@repo/browserslist",
+  "version": "1.0.0",
+  "private": true,
+  "files": [
+    "browserslist"
+  ]
+}

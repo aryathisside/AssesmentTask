@@ -1,0 +1,10 @@
+{
+  "extends": "../../packages/config-ts/tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ES2020",
+    "moduleResolution": "node",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "types": []
+  }
+}

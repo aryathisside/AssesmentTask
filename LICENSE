@@ -1,0 +1,49 @@
+📄 LICENSE (Lumixion Proprietary)
+Copyright © 2025 Lumixion. All rights reserved.
+
+Ownership
+This repository, including but not limited to:
+- source code
+- configuration files
+- smart contracts
+- documentation
+- tests and tooling
+is the exclusive intellectual property of Lumixion.
+
+Permitted Use
+This codebase is provided solely for the purpose of:
+- Technical evaluation of candidates
+- Internal testing and review
+- Authorized development under Lumixion supervision
+
+Candidates and third parties are granted a limited, temporary, non-transferable, non-exclusive license to view, modify, and run this code only as required for the evaluation process.
+
+Prohibited Use
+Without explicit written permission from Lumixion, you may NOT:
+- Copy, redistribute, or publish this repository (in whole or in part)
+- Use this code for commercial or production purposes
+- Deploy this code to mainnet or any production environment
+- Reuse this code in personal, open-source, or third-party projects
+- Share this repository with others
+
+Confidentiality
+This repository may contain confidential or proprietary implementation patterns.
+Unauthorized disclosure may result in legal action.
+
+No Warranty
+This code is provided “AS IS”, without warranty of any kind, express or implied, including but not limited to:
+- fitness for a particular purpose
+- merchantability
+- security guarantees
+
+Lumixion is not liable for any damages arising from the use or misuse of this repository.
+
+Termination
+Any violation of this license automatically terminates your right to use this code and requires immediate deletion of all copies.
+
+Contact
+For permissions or questions regarding this license, contact:
+
+Lumixion
+🌐 https://www.lumixion.io
+📧 contact@lumixion.io

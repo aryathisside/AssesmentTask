@@ -1,0 +1,39 @@
+{
+  "name": "angular-app",
+  "private": true,
+  "scripts": {
+    "dev": "ng serve",
+    "build": "ng build",
+    "lint": "eslint . --ext .ts",
+    "lint:styles": "stylelint \"src/**/*.{css,scss}\"",
+    "format": "prettier -w ."
+  },
+  "dependencies": {
+    "@angular/core": "^19.2.18",
+    "@angular/common": "^19.2.18",
+    "@angular/compiler": "^19.2.18",
+    "@angular/platform-browser": "^19.2.18",
+    "@angular/platform-browser-dynamic": "^19.2.18",
+    "@angular/forms": "^19.2.18",
+    "@angular/router": "^19.2.18",
+    "rxjs": "^7.8.0",
+    "zone.js": "^0.14.0",
+    "ethers": "^6.8.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "^19.2.18",
+    "@angular/compiler-cli": "^19.2.18",
+    "@angular-devkit/build-angular": "^19.2.18",
+    "@angular-devkit/core": "^19.2.18",
+    "typescript": "^5.8.4",
+    "tailwindcss": "^3.4.10",
+    "postcss": "^8.4.45",
+    "autoprefixer": "^10.4.20"
+  },
+  "browser": {
+    "fs": false,
+    "os": false,
+    "path": false,
+    "crypto": false
+  }
+}
